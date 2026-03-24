@@ -1,0 +1,19 @@
+[project]
+name = "avatar-backend"
+version = "0.1.0"
+description = "FastAPI backend for the interactive avatar portfolio"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",
+    "grpcio",
+    "httpx",
+    "nvidia-audio2face-3d",
+    "nvidia-pipecat",
+    "pipecat-ai[nvidia,silero]",
+    "python-dotenv",
+    "uvicorn[standard]",
+    "websockets",
+]
+
+[tool.uv]
+package = false
