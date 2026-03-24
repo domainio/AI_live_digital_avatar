@@ -62,7 +62,8 @@ All four services run in NVIDIA's cloud (NVCF). A single API key is all you need
 
 <br>
 
-## Architecture (sequence diagram)
+## Architecture
+### Sequence Diagram
 
 <div align="center">
   <img src="docs/sequence-diagram.svg" alt="Sequence Diagram" width="100%">
